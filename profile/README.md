@@ -1,8 +1,8 @@
-<!--<p align="center">
+<p align="center">
   <a href="https://fcsapi.com">
-    <img src="https://fcsapi.com/assets/images/logo.png" alt="FCS API" width="200">
+    <img src="https://fcsapi.com/assets/v2/icons/icon-512.png" alt="FCS API" width="200">
   </a>
-</p>-->
+</p>
 
 <h3 align="center">Real-Time Financial Market Data API</h3>
 
